@@ -21,3 +21,12 @@ This study uses the **MIMIC-IV v3.1** database. Due to data use agreements, raw 
 Install dependencies via:
 ```bash
 pip install -r requirements.txt
+
+#### ② `requirements.txt`
+```text
+duckdb
+numpy
+pandas
+statsmodels
+scikit-learn
+openpyxl
