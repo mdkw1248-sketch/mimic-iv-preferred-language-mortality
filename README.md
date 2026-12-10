@@ -4,7 +4,7 @@ This repository contains the data extraction and statistical analysis code for e
 
 ## Preregistration
 The study protocol and Statistical Analysis Plan (SAP) were preregistered on the Open Science Framework (OSF):
-- **OSF Registration:** [ここにOSFのURLまたはDOIを記載]
+- **OSF Registration:** [10.17605/OSF.IO/JN5XM]
 
 ## Data Access
 This study uses the **MIMIC-IV v3.1** database. Due to data use agreements, raw patient data are not included in this repository. Researchers can request access to MIMIC-IV via [PhysioNet](https://physionet.org/content/mimiciv/3.1/) after completing the required credentialing and data use agreement.
